@@ -1,12 +1,14 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { NavLink } from 'react-router-dom'
 
+const WHATSAPP_PHONE = '254712312922'
+
 const services = [
-  { slug: 'sofa-cleaning', label: 'Sofa cleaning' },
-  { slug: 'carpet-cleaning', label: 'Carpet cleaning' },
-  { slug: 'post-construction-cleaning', label: 'Post construction cleaning' },
-  { slug: 'mattress-cleaning', label: 'Mattress cleaning' },
-  { slug: 'laundry-cleaning', label: 'Laundry cleaning' }
+  { slug: 'sofa-cleaning', label: 'Sofa Cleaning' },
+  { slug: 'carpet-cleaning', label: 'Carpet Cleaning' },
+  { slug: 'post-construction-cleaning', label: 'Post Construction Cleaning' },
+  { slug: 'mattress-cleaning', label: 'Mattress Cleaning' },
+  { slug: 'laundry-cleaning', label: 'Laundry Cleaning' }
 ]
 
 export default function Header(){
@@ -34,7 +36,7 @@ export default function Header(){
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <h2 className="logo">Sofa Spark</h2>
+        <NavLink to="/" className="logo" aria-label="Sofa Spark home">Sofa Spark</NavLink>
         <nav className="main-nav" aria-label="Main navigation">
           <NavLink to="/" end className={({isActive})=> isActive ? 'nav-link active' : 'nav-link'}>Home</NavLink>
 
@@ -46,7 +48,7 @@ export default function Header(){
               onClick={() => setOpen(o=>!o)}
             >
               Services
-              <span className={`caret ${open ? 'open' : ''}`}>▾</span>
+              <span className={`caret ${open ? 'open' : ''}`} aria-hidden="true" />
             </button>
 
             <div className="dropdown-menu" role="menu" style={{display: open ? 'flex' : 'none'}}>
@@ -58,7 +60,7 @@ export default function Header(){
                   onClick={() => setOpen(false)}
                 >{s.label}</NavLink>
               ))}
-              <NavLink to="/services" className="dropdown-item" onClick={() => setOpen(false)}>All services</NavLink>
+              <NavLink to="/services" className="dropdown-item" onClick={() => setOpen(false)}>All Services</NavLink>
             </div>
           </div>
 
@@ -66,8 +68,8 @@ export default function Header(){
           <NavLink to="/contact" className={({isActive})=> isActive ? 'nav-link active' : 'nav-link'}>Contact</NavLink>
 
           <a
-            className="btn btn-ghost"
-            href={`https://wa.me/0712312922?text=${encodeURIComponent('Hi, I want to book a cleaning service.')}`}
+            className="btn btn-ghost header-cta"
+            href={`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent('Hi, I want to book a cleaning service.')}`}
             target="_blank"
             rel="noreferrer"
           >

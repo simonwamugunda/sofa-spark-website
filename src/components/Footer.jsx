@@ -1,4 +1,7 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
+
+const WHATSAPP_PHONE = '254712312922'
 
 export default function Footer(){
   return (
@@ -8,13 +11,12 @@ export default function Footer(){
           <div className="footer-brand">
             <h4 className="footer-title">Sofa Spark</h4>
             <p className="footer-tagline">
-              Guru-level cleaning for <strong>sofas</strong>, <strong>carpets</strong> & <strong>mattresses</strong>.
-              Fast responses. Eco-friendly results.
+              Professional sofa, carpet, mattress, laundry, and post-construction cleaning for homes and businesses around Kiambu.
             </p>
             <div className="footer-cta">
               <a
-                className="btn btn-ghost btn-small"
-                href={`https://wa.me/0712312922?text=${encodeURIComponent('Hi, I want an instant quote.')}`}
+                className="btn btn-light btn-small"
+                href={`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent('Hi, I want an instant cleaning quote.')}`}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -28,32 +30,31 @@ export default function Footer(){
               <h5>Hotline</h5>
               <p><a href="tel:0712312922">0712312922</a></p>
               <p><a href="tel:0739018641">0739018641</a></p>
-              <p className="footer-note">We confirm booking quickly on WhatsApp.</p>
+              <p className="footer-note">Fastest booking confirmations happen on WhatsApp.</p>
             </div>
 
             <div className="footer-col">
               <h5>Areas We Serve</h5>
-              <p>Limuru · Karanjee · Manguo</p>
-              <p className="footer-note">On-time cleaning slots available.</p>
+              <p>Limuru, Karanjee, Manguo</p>
+              <p className="footer-note">Nearby Kiambu locations can ask for availability.</p>
             </div>
 
             <div className="footer-col">
               <h5>Top Services</h5>
               <ul className="footer-links">
-                <li><a href="/services/sofa-cleaning">Sofa Cleaning</a></li>
-                <li><a href="/services/carpet-cleaning">Carpet Cleaning</a></li>
-                <li><a href="/services/mattress-cleaning">Mattress Cleaning</a></li>
+                <li><Link to="/services/sofa-cleaning">Sofa Cleaning</Link></li>
+                <li><Link to="/services/carpet-cleaning">Carpet Cleaning</Link></li>
+                <li><Link to="/services/mattress-cleaning">Mattress Cleaning</Link></li>
               </ul>
             </div>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Sofa Spark. Cleaned with care.</span>
-          <span className="footer-small">Eco-friendly • Fast turnaround • Professional finish</span>
+          <span>Copyright {new Date().getFullYear()} Sofa Spark. Cleaned with care.</span>
+          <span className="footer-small">Eco-friendly products | Fast turnaround | Professional finish</span>
         </div>
       </div>
     </footer>
   )
 }
-
