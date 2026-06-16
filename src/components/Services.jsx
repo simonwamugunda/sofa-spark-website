@@ -20,7 +20,7 @@ export default function Services(){
         </ul>
         <div className="areas">
           <strong>Areas we serve:</strong>
-          <p>Kiambu: Limuru, Karanjee and Manguo areas</p>
+          <p>Serving the whole of Kiambu, 24/7</p>
         </div>
       </div>
     </section>

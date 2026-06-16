@@ -7,10 +7,11 @@ export default function Contact(){
         <h3>Contact Us</h3>
         <p>Call or WhatsApp us for fast cleaning bookings:</p>
         <ul>
-          <li><a href="tel:0712312922">0712312922</a></li>
-          <li><a href="tel:0739018641">0739018641</a></li>
+          <li><a href="tel:0742382148">0742382148</a></li>
+          <li>0712312922</li>
+          <li>0739018641</li>
         </ul>
-        <p>We serve Limuru, Karanjee, Manguo, and nearby Kiambu areas.</p>
+        <p>We serve the whole of Kiambu with 24/7 cleaning services.</p>
       </div>
     </section>
   )

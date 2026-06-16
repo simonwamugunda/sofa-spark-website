@@ -11,7 +11,7 @@ export default function Home(){
       >
         <div className="container page-hero-inner">
           <div className="hero-text">
-            <p className="eyebrow">Professional cleaning in Limuru, Karanjee and Manguo</p>
+            <p className="eyebrow">Professional cleaning across the whole of Kiambu</p>
             <h1>Sofa Spark</h1>
             <p className="hero-sub">
               Restore the comfort, color, and freshness of your sofas, carpets, mattresses, laundry, and post-construction spaces with a team that works neatly and responds fast.
@@ -22,7 +22,7 @@ export default function Home(){
             </div>
             <div className="proof-list" aria-label="Service strengths">
               <span>Eco-friendly products</span>
-              <span>Fast WhatsApp booking</span>
+              <span>24/7 cleaning services</span>
               <span>Careful home handling</span>
             </div>
           </div>

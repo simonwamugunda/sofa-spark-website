@@ -1,6 +1,6 @@
 import React from 'react'
 
-const WHATSAPP_PHONE = '254712312922'
+const WHATSAPP_PHONE = '254742382148'
 
 export default function ContactPage(){
   return (
@@ -25,10 +25,11 @@ export default function ContactPage(){
                 Call or WhatsApp us and we will confirm your service, location, and the next available cleaning slot.
               </p>
               <div className="contact-lines">
-                <a href="tel:0712312922">0712312922</a>
-                <a href="tel:0739018641">0739018641</a>
+                <a href="tel:0742382148">0742382148</a>
+                <span>0712312922</span>
+                <span>0739018641</span>
               </div>
-              <p className="muted-copy">Serving Limuru, Karanjee, Manguo, and nearby Kiambu areas.</p>
+              <p className="muted-copy">Serving the whole of Kiambu with 24/7 cleaning services.</p>
 
               <div className="contact-actions">
                 <a

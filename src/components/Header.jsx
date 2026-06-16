@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { NavLink } from 'react-router-dom'
 
-const WHATSAPP_PHONE = '254712312922'
+const WHATSAPP_PHONE = '254742382148'
 
 const services = [
   { slug: 'sofa-cleaning', label: 'Sofa Cleaning' },

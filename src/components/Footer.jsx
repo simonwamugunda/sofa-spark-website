@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-const WHATSAPP_PHONE = '254712312922'
+const WHATSAPP_PHONE = '254742382148'
 
 export default function Footer(){
   return (
@@ -11,7 +11,7 @@ export default function Footer(){
           <div className="footer-brand">
             <h4 className="footer-title">Sofa Spark</h4>
             <p className="footer-tagline">
-              Professional sofa, carpet, mattress, laundry, and post-construction cleaning for homes and businesses around Kiambu.
+              Professional sofa, carpet, mattress, laundry, and post-construction cleaning for homes and businesses across the whole of Kiambu, 24/7.
             </p>
             <div className="footer-cta">
               <a
@@ -28,15 +28,16 @@ export default function Footer(){
           <div className="footer-grid">
             <div className="footer-col">
               <h5>Hotline</h5>
-              <p><a href="tel:0712312922">0712312922</a></p>
-              <p><a href="tel:0739018641">0739018641</a></p>
+              <p><a href="tel:0742382148">0742382148</a></p>
+              <p>0712312922</p>
+              <p>0739018641</p>
               <p className="footer-note">Fastest booking confirmations happen on WhatsApp.</p>
             </div>
 
             <div className="footer-col">
               <h5>Areas We Serve</h5>
-              <p>Limuru, Karanjee, Manguo</p>
-              <p className="footer-note">Nearby Kiambu locations can ask for availability.</p>
+              <p>The whole of Kiambu</p>
+              <p className="footer-note">24/7 cleaning services available by booking.</p>
             </div>
 
             <div className="footer-col">

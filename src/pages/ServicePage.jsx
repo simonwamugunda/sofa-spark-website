@@ -2,7 +2,7 @@ import React from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { getServiceBySlug } from './serviceImages'
 
-const WHATSAPP_PHONE = '254712312922'
+const WHATSAPP_PHONE = '254742382148'
 
 export default function ServicePage(){
   const { slug } = useParams()
@@ -60,7 +60,7 @@ export default function ServicePage(){
                 {service.highlights.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
-                <li>Friendly team serving Limuru, Karanjee and Manguo</li>
+                <li>Friendly team serving the whole of Kiambu, 24/7</li>
               </ul>
               <a
                 href={`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(bookingText)}`}

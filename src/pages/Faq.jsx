@@ -2,10 +2,10 @@ import React from 'react'
 
 const faqs = [
   { q: 'How do I book a cleaning service?', a: 'Send us a WhatsApp message or use the contact form. Tell us your service, location, and preferred time, then we confirm availability.' },
-  { q: 'What areas do you serve?', a: 'We currently serve Limuru, Karanjee, Manguo, and nearby areas in Kiambu.' },
+  { q: 'What areas do you serve?', a: 'We serve the whole of Kiambu with 24/7 cleaning services.' },
   { q: 'Are your cleaning products safe for homes?', a: 'Yes. We use eco-conscious cleaning solutions and choose methods that are suitable for normal home and office use.' },
   { q: 'Can I book more than one service at once?', a: 'Yes. You can combine sofa, carpet, mattress, laundry, and post-construction cleaning depending on what your space needs.' },
-  { q: 'How fast can you respond?', a: 'We respond fastest on WhatsApp and confirm the next available cleaning slot as soon as possible.' }
+  { q: 'How fast can you respond?', a: 'We offer 24/7 services and respond fastest on WhatsApp to confirm the next available cleaning slot.' }
 ]
 
 export default function Faq(){
